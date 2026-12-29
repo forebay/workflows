@@ -1,0 +1,16 @@
+name: Neutral
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  neutral:
+    uses: intisy/workflows/.github/workflows/neutral-daily.yml@67018dd07fab2897d56031acca3af3a66ff90171
+    with:
+      commit: 67018dd07fab2897d56031acca3af3a66ff90171
+      cores: spisor/library forebay/forebay-library

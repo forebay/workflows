@@ -111,5 +111,9 @@ forebay letters wakatime
 spisor letters forebay
 weivel letters spisor
 
-# Names that mean one application, so that two users cannot pass as different through them.
-same claude anthropic
+# The applications a repo may say it serves: the first name of a line, with the other names that mean the same one, so
+# that two users cannot pass as different through them. A new application is one line more.
+same claude anthropic sonnet haiku opus
+same opencode
+same openai chatgpt
+same gemini antigravity generativelanguage
