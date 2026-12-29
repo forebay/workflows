@@ -3,11 +3,11 @@
   "id": "workflows",
   "api": 1,
   "repo": {
-    "role": "Shared reusable GitHub Actions workflows",
+    "role": "Names the shared libraries must not hold",
     "category": "tool",
     "tech": [],
     "topics": [
-      "github-actions",
+      "names",
       "ci"
     ]
   }
