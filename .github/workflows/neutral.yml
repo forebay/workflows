@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   neutral:
-    uses: intisy/workflows/.github/workflows/neutral-daily.yml@67018dd07fab2897d56031acca3af3a66ff90171
+    uses: intisy/workflows/.github/workflows/neutral-daily.yml@d8003c4f7faf778d7fd4a742ec8cb3a0b73d20be
     with:
-      commit: 67018dd07fab2897d56031acca3af3a66ff90171
-      cores: spisor/library forebay/forebay-library
+      commit: d8003c4f7faf778d7fd4a742ec8cb3a0b73d20be
+      cores: spisor/library forebay/forebay-library spisor/interface
