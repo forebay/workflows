@@ -1,0 +1,5 @@
+{
+  "format": 4,
+  "name": "workflows",
+  "description": "Shared reusable GitHub Actions workflows for the forebay AI-proxy ecosystem."
+}
